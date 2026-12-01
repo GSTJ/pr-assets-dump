@@ -1,0 +1,19 @@
+│  No config files with names ["lefthook" ".lefthook" ".config/lefthook"] have been found in "/private/var/folders/_k/bw14_lm517v7c65ggwq0b7gr0000gn/T/code-push-release-check-qUYKE5"
+│  No config files with names ["lefthook" ".lefthook" ".config/lefthook"] have been found in "/private/var/folders/_k/bw14_lm517v7c65ggwq0b7gr0000gn/T/code-push-release-check-qUYKE5"
+Release plan passed: chore: maintain tooling -> skip
+│  No config files with names ["lefthook" ".lefthook" ".config/lefthook"] have been found in "/private/var/folders/_k/bw14_lm517v7c65ggwq0b7gr0000gn/T/code-push-release-check-YvX771"
+│  No config files with names ["lefthook" ".lefthook" ".config/lefthook"] have been found in "/private/var/folders/_k/bw14_lm517v7c65ggwq0b7gr0000gn/T/code-push-release-check-YvX771"
+Release plan passed: build(deps): patch tooling -> 2.0.2
+│  No config files with names ["lefthook" ".lefthook" ".config/lefthook"] have been found in "/private/var/folders/_k/bw14_lm517v7c65ggwq0b7gr0000gn/T/code-push-release-check-FXA72x"
+│  No config files with names ["lefthook" ".lefthook" ".config/lefthook"] have been found in "/private/var/folders/_k/bw14_lm517v7c65ggwq0b7gr0000gn/T/code-push-release-check-FXA72x"
+Release plan passed: fix: correct plugin -> 2.0.2
+│  No config files with names ["lefthook" ".lefthook" ".config/lefthook"] have been found in "/private/var/folders/_k/bw14_lm517v7c65ggwq0b7gr0000gn/T/code-push-release-check-FogywN"
+│  No config files with names ["lefthook" ".lefthook" ".config/lefthook"] have been found in "/private/var/folders/_k/bw14_lm517v7c65ggwq0b7gr0000gn/T/code-push-release-check-FogywN"
+Release plan passed: feat: add option -> 2.1.0
+│  No config files with names ["lefthook" ".lefthook" ".config/lefthook"] have been found in "/private/var/folders/_k/bw14_lm517v7c65ggwq0b7gr0000gn/T/code-push-release-check-e3XuRw"
+│  No config files with names ["lefthook" ".lefthook" ".config/lefthook"] have been found in "/private/var/folders/_k/bw14_lm517v7c65ggwq0b7gr0000gn/T/code-push-release-check-e3XuRw"
+Release plan passed: ci!: change contract -> 3.0.0
+│  No config files with names ["lefthook" ".lefthook" ".config/lefthook"] have been found in "/private/var/folders/_k/bw14_lm517v7c65ggwq0b7gr0000gn/T/code-push-release-check-2hET4u"
+│  No config files with names ["lefthook" ".lefthook" ".config/lefthook"] have been found in "/private/var/folders/_k/bw14_lm517v7c65ggwq0b7gr0000gn/T/code-push-release-check-2hET4u"
+WARNING The recommended bump is "undefined", but is overridden with "patch".
+Release plan passed: chore: maintain tooling -> 2.0.2

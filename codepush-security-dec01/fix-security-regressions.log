@@ -1,0 +1,5 @@
+undici 7.30.1 rejected excessive content encodings without crashing.
+Dependency security checks passed for @xmldom/xmldom, js-yaml, nanoid and image-size.
+Expo config merge rejected prototype poisoning and preserved safe values.
+Security migrations passed: deepmerge prototype controls, callable/named minimatch, bounded patterns, glob cancellation, Zod size gates and Expo schemas, FTP parser.
+glob ignore expansion limits and cross-spawn runtime/Windows parser checks passed (no Windows execution).
