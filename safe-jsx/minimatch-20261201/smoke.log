@@ -1,0 +1,7 @@
+Built Safe JSX plugin with ESLint 10.15.0
+Input: const count = 0; const view = <div>{count && <span />}</div>;
+Reported: safe-jsx/jsx-explicit-boolean
+Fixed: const count = 0; const view = <div>{Boolean(count) && <span />}</div>;
+Re-lint: 0 errors
+ESLint resolves minimatch 11.0.9
+ESLint config-array resolves minimatch 11.0.9
