@@ -1,0 +1,428 @@
+[
+  {
+    "package": "@babel/core",
+    "version": "7.29.13",
+    "published": "2026-11-04T16:35:01.415Z",
+    "ageDays": 32.814572681631944
+  },
+  {
+    "package": "@babel/generator",
+    "version": "7.29.15",
+    "published": "2026-11-20T17:25:55.883Z",
+    "ageDays": 16.779219906342593
+  },
+  {
+    "package": "@babel/helper-compilation-targets",
+    "version": "7.29.13",
+    "published": "2026-11-04T16:35:03.800Z",
+    "ageDays": 32.81454482755787
+  },
+  {
+    "package": "@babel/helper-module-transforms",
+    "version": "7.29.14",
+    "published": "2026-11-11T19:54:35.467Z",
+    "ageDays": 25.675984014780095
+  },
+  {
+    "package": "@babel/helper-string-parser",
+    "version": "7.29.15",
+    "published": "2026-11-20T17:26:06.751Z",
+    "ageDays": 16.77909396388889
+  },
+  {
+    "package": "@babel/helpers",
+    "version": "7.29.15",
+    "published": "2026-11-20T17:27:25.513Z",
+    "ageDays": 16.77818246630787
+  },
+  {
+    "package": "@babel/parser",
+    "version": "7.29.15",
+    "published": "2026-11-20T17:27:25.176Z",
+    "ageDays": 16.778186686782405
+  },
+  {
+    "package": "@babel/plugin-syntax-async-generators",
+    "version": "7.8.4",
+    "published": "2020-01-13T21:15:49.301Z",
+    "ageDays": 2519.619573690602
+  },
+  {
+    "package": "@babel/plugin-syntax-bigint",
+    "version": "7.8.3",
+    "published": "2020-01-13T21:12:19.572Z",
+    "ageDays": 2519.622001939317
+  },
+  {
+    "package": "@babel/plugin-syntax-class-properties",
+    "version": "7.12.13",
+    "published": "2021-02-03T01:10:30.638Z",
+    "ageDays": 2133.4565962364354
+  },
+  {
+    "package": "@babel/plugin-syntax-class-static-block",
+    "version": "7.14.5",
+    "published": "2021-06-09T23:11:42.208Z",
+    "ageDays": 2006.5391010028472
+  },
+  {
+    "package": "@babel/plugin-syntax-import-attributes",
+    "version": "7.29.7",
+    "published": "2026-05-25T11:15:49.844Z",
+    "ageDays": 196.03623506153934
+  },
+  {
+    "package": "@babel/plugin-syntax-import-meta",
+    "version": "7.10.4",
+    "published": "2020-06-30T13:11:46.202Z",
+    "ageDays": 2350.955721700162
+  },
+  {
+    "package": "@babel/plugin-syntax-json-strings",
+    "version": "7.8.3",
+    "published": "2020-01-13T21:13:07.023Z",
+    "ageDays": 2519.6214528624537
+  },
+  {
+    "package": "@babel/plugin-syntax-jsx",
+    "version": "7.29.7",
+    "published": "2026-05-25T11:15:52.037Z",
+    "ageDays": 196.0362098413889
+  },
+  {
+    "package": "@babel/plugin-syntax-logical-assignment-operators",
+    "version": "7.10.4",
+    "published": "2020-06-30T13:11:47.198Z",
+    "ageDays": 2350.9557104038427
+  },
+  {
+    "package": "@babel/plugin-syntax-nullish-coalescing-operator",
+    "version": "7.8.3",
+    "published": "2020-01-13T21:14:03.100Z",
+    "ageDays": 2519.6208045684493
+  },
+  {
+    "package": "@babel/plugin-syntax-numeric-separator",
+    "version": "7.10.4",
+    "published": "2020-06-30T13:11:49.810Z",
+    "ageDays": 2350.9556806799537
+  },
+  {
+    "package": "@babel/plugin-syntax-object-rest-spread",
+    "version": "7.8.3",
+    "published": "2020-01-13T21:14:13.517Z",
+    "ageDays": 2519.620684025058
+  },
+  {
+    "package": "@babel/plugin-syntax-optional-catch-binding",
+    "version": "7.8.3",
+    "published": "2020-01-13T21:14:30.870Z",
+    "ageDays": 2519.620483252512
+  },
+  {
+    "package": "@babel/plugin-syntax-optional-chaining",
+    "version": "7.8.3",
+    "published": "2020-01-13T21:14:43.325Z",
+    "ageDays": 2519.6203390212618
+  },
+  {
+    "package": "@babel/plugin-syntax-private-property-in-object",
+    "version": "7.14.5",
+    "published": "2021-06-09T23:11:53.125Z",
+    "ageDays": 2006.538975599919
+  },
+  {
+    "package": "@babel/plugin-syntax-top-level-await",
+    "version": "7.14.5",
+    "published": "2021-06-09T23:11:55.826Z",
+    "ageDays": 2006.53894452897
+  },
+  {
+    "package": "@babel/plugin-syntax-typescript",
+    "version": "7.29.7",
+    "published": "2026-05-25T11:15:55.177Z",
+    "ageDays": 196.03617450251159
+  },
+  {
+    "package": "@babel/traverse",
+    "version": "7.29.15",
+    "published": "2026-11-20T17:26:28.891Z",
+    "ageDays": 16.778840489733795
+  },
+  {
+    "package": "@babel/types",
+    "version": "7.29.15",
+    "published": "2026-11-20T17:25:50.254Z",
+    "ageDays": 16.779287623148146
+  },
+  {
+    "package": "@conventional-changelog/template",
+    "version": "1.4.1",
+    "published": "2026-11-01T19:53:06.979Z",
+    "ageDays": 35.67701046849537
+  },
+  {
+    "package": "@eslint-community/regexpp",
+    "version": "4.12.3",
+    "published": "2026-11-08T08:41:14.425Z",
+    "ageDays": 29.1435909725
+  },
+  {
+    "package": "@jridgewell/resolve-uri",
+    "version": "3.1.3",
+    "published": "2026-11-13T04:00:07.343Z",
+    "ageDays": 24.33881191087963
+  },
+  {
+    "package": "@sinonjs/fake-timers",
+    "version": "15.5.0",
+    "published": "2026-11-15T22:28:26.639Z",
+    "ageDays": 21.56914441983796
+  },
+  {
+    "package": "@ts-morph/common",
+    "version": "0.29.1",
+    "published": "2026-11-16T20:48:32.324Z",
+    "ageDays": 20.63852341113426
+  },
+  {
+    "package": "@unrs/resolver-binding-android-arm-eabi",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:58:57.772Z",
+    "ageDays": 36.71461752878472
+  },
+  {
+    "package": "@unrs/resolver-binding-android-arm64",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:58:56.120Z",
+    "ageDays": 36.71463693292824
+  },
+  {
+    "package": "@unrs/resolver-binding-darwin-arm64",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:42.421Z",
+    "ageDays": 36.714101055497686
+  },
+  {
+    "package": "@unrs/resolver-binding-darwin-x64",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:48.317Z",
+    "ageDays": 36.714032886712964
+  },
+  {
+    "package": "@unrs/resolver-binding-freebsd-x64",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:56.237Z",
+    "ageDays": 36.71394133961805
+  },
+  {
+    "package": "@unrs/resolver-binding-linux-arm-gnueabihf",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:02.937Z",
+    "ageDays": 36.714558295254626
+  },
+  {
+    "package": "@unrs/resolver-binding-linux-arm-musleabihf",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:07.664Z",
+    "ageDays": 36.71450370202547
+  },
+  {
+    "package": "@unrs/resolver-binding-linux-arm64-gnu",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:26.269Z",
+    "ageDays": 36.71428855515046
+  },
+  {
+    "package": "@unrs/resolver-binding-linux-arm64-musl",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:29.594Z",
+    "ageDays": 36.71425028918981
+  },
+  {
+    "package": "@unrs/resolver-binding-linux-loong64-gnu",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:16.526Z",
+    "ageDays": 36.71440149170139
+  },
+  {
+    "package": "@unrs/resolver-binding-linux-loong64-musl",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:20.512Z",
+    "ageDays": 36.71435539930555
+  },
+  {
+    "package": "@unrs/resolver-binding-linux-ppc64-gnu",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:25.167Z",
+    "ageDays": 36.71430157458333
+  },
+  {
+    "package": "@unrs/resolver-binding-linux-riscv64-gnu",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:29.315Z",
+    "ageDays": 36.71425378034722
+  },
+  {
+    "package": "@unrs/resolver-binding-linux-riscv64-musl",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:55.599Z",
+    "ageDays": 36.71394950969907
+  },
+  {
+    "package": "@unrs/resolver-binding-linux-s390x-gnu",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:38.430Z",
+    "ageDays": 36.714148425231485
+  },
+  {
+    "package": "@unrs/resolver-binding-linux-x64-gnu",
+    "version": "1.13.0",
+    "published": "2026-10-31T19:00:00.852Z",
+    "ageDays": 36.7138890090625
+  },
+  {
+    "package": "@unrs/resolver-binding-linux-x64-musl",
+    "version": "1.13.0",
+    "published": "2026-10-31T19:00:05.833Z",
+    "ageDays": 36.71383162473379
+  },
+  {
+    "package": "@unrs/resolver-binding-openharmony-arm64",
+    "version": "1.13.0",
+    "published": "2026-10-31T19:00:04.742Z",
+    "ageDays": 36.71384425895833
+  },
+  {
+    "package": "@unrs/resolver-binding-win32-arm64-msvc",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:51.414Z",
+    "ageDays": 36.713998574606485
+  },
+  {
+    "package": "@unrs/resolver-binding-win32-ia32-msvc",
+    "version": "1.13.0",
+    "published": "2026-10-31T18:59:12.054Z",
+    "ageDays": 36.71445411256945
+  },
+  {
+    "package": "@unrs/resolver-binding-win32-x64-msvc",
+    "version": "1.13.0",
+    "published": "2026-10-31T19:01:03.931Z",
+    "ageDays": 36.713159477881945
+  },
+  {
+    "package": "argparse",
+    "version": "3.0.4",
+    "published": "2026-10-24T07:16:22.794Z",
+    "ageDays": 44.2025244515625
+  },
+  {
+    "package": "argue-cli",
+    "version": "3.2.1",
+    "published": "2026-11-16T13:48:21.977Z",
+    "ageDays": 20.93031176548611
+  },
+  {
+    "package": "babel-jest",
+    "version": "30.5.2",
+    "published": "2026-09-18T13:56:28.752Z",
+    "ageDays": 79.9246783012963
+  },
+  {
+    "package": "babel-preset-current-node-syntax",
+    "version": "1.2.0",
+    "published": "2025-07-30T15:14:08.281Z",
+    "ageDays": 494.87075064498845
+  },
+  {
+    "package": "babel-preset-jest",
+    "version": "30.5.0",
+    "published": "2026-08-28T08:28:15.468Z",
+    "ageDays": 101.15261000181712
+  },
+  {
+    "package": "baseline-browser-mapping",
+    "version": "2.11.39",
+    "published": "2026-11-19T22:04:13.814Z",
+    "ageDays": 17.58596259409722
+  },
+  {
+    "package": "brace-expansion",
+    "version": "5.0.13",
+    "published": "2026-11-11T12:27:55.676Z",
+    "ageDays": 25.986172307743054
+  },
+  {
+    "package": "browserslist",
+    "version": "4.29.6",
+    "published": "2026-11-16T17:33:27.667Z",
+    "ageDays": 20.773996832662036
+  },
+  {
+    "package": "caniuse-lite",
+    "version": "1.0.30001827",
+    "published": "2026-11-22T22:50:54.930Z",
+    "ageDays": 14.553542831631944
+  },
+  {
+    "package": "ci-info",
+    "version": "4.5.0",
+    "published": "2026-11-09T10:36:21.915Z",
+    "ageDays": 28.063646547754633
+  },
+  {
+    "package": "electron-to-chromium",
+    "version": "1.5.492",
+    "published": "2026-11-19T23:04:58.074Z",
+    "ageDays": 17.54378524570602
+  },
+  {
+    "package": "graceful-fs",
+    "version": "4.2.12",
+    "published": "2026-11-12T12:06:24.936Z",
+    "ageDays": 25.001112219432873
+  },
+  {
+    "package": "napi-postinstall",
+    "version": "0.3.8",
+    "published": "2026-11-03T01:26:01.651Z",
+    "ageDays": 34.44582616915509
+  },
+  {
+    "package": "node-releases",
+    "version": "2.0.65",
+    "published": "2026-11-17T11:41:31.931Z",
+    "ageDays": 20.01839264765046
+  },
+  {
+    "package": "semver",
+    "version": "6.3.2",
+    "published": "2026-11-02T19:47:36.521Z",
+    "ageDays": 34.68083958025463
+  },
+  {
+    "package": "semver",
+    "version": "7.8.6",
+    "published": "2026-11-02T17:05:43.359Z",
+    "ageDays": 34.79326055138889
+  },
+  {
+    "package": "ts-jest",
+    "version": "29.4.15",
+    "published": "2026-10-15T05:41:43.481Z",
+    "ageDays": 53.26826008291667
+  },
+  {
+    "package": "unrs-resolver",
+    "version": "1.13.0",
+    "published": "2026-10-31T19:00:09.630Z",
+    "ageDays": 36.71379040177083
+  },
+  {
+    "package": "update-browserslist-db",
+    "version": "1.4.0",
+    "published": "2026-11-16T17:27:45.593Z",
+    "ageDays": 20.777957281493055
+  }
+]
