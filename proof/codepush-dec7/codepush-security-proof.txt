@@ -1,0 +1,19 @@
+CodePush security consumer checks
+Head 3d20154b5bcd93e45e2b831796a45628bd190201
+
+baseline cross-spawn7.1.0 quoted/bare batch command normalize identically: false
+fixed cross-spawn7.1.2 quoted/bare batch command normalize identically: true
+Windows parser exercised locally on macOS; no cmd.exe execution.
+
+Dependency security checks passed for @xmldom/xmldom, js-yaml, nanoid and image-size.
+glob 7 consumer uses patched walker; callback, sync, braces and rimraf controls passed.
+Security migrations passed: deepmerge prototype controls, callable/named minimatch, bounded patterns, glob cancellation, Zod size gates and Expo schemas, FTP parser.
+glob ignore expansion limits and cross-spawn runtime/Windows parser checks passed (no Windows execution).
+ws 7.5.14: normal traffic passed; ping burst terminated at 60 pending pongs.
+ws 8.23.0: normal traffic passed; ping burst terminated at 60 pending pongs.
+2 vulnerabilities found
+Severity: 2 high (2 ignored)
+
+Test Suites: 9 passed, 9 total
+Tests:       80 passed, 80 total
+Packed plugin contains build/index.js and app.plugin.js; development adapter excluded.
