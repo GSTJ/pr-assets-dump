@@ -1,0 +1,8 @@
+Safe JSX built-plugin smoke test
+PR #219, head 3b59bdf063b0edc86b33e165fc1c0746f02df12a
+Input:  const count = 0; const row = count && <span />;
+Output: const count = 0; const row = Boolean(count) && <span />;
+PASS: unsafe numeric condition reported and fixed
+PASS: known boolean condition accepted
+PASS: shadowed Boolean uses !!(count)
+All built-plugin behavior checks passed.
