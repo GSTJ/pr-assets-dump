@@ -1,0 +1,10 @@
+{
+  "title": "",
+  "dialogs": [
+    {
+      "label": null,
+      "text": "Example ModalThis is an example to showcase the imperative Magic Modal!Close ModalOpen Toast"
+    }
+  ],
+  "text": "Show ModalShow Undismissable ModalShow Scrollable ModalShow Replacing ModalsShow Keyboard Avoiding ModalShow Zoom In ModalShow Updating ModalShow ToastSwipe To DismissExample ModalThis is an example to showcase the imperative Magic Modal!Close ModalOpen Toast\n"
+}
