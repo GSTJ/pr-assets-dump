@@ -1,0 +1,32 @@
+{
+  "@types/node": {
+    "version": "26.6.10",
+    "published": "2026-11-25T07:36:48.386Z",
+    "ageDays": 14.184818476979167
+  },
+  "systeminformation": {
+    "version": "5.33.26",
+    "published": "2026-11-24T17:02:37.703Z",
+    "ageDays": 14.791888047592591
+  },
+  "js-yaml": {
+    "version": "5.5.0",
+    "published": "2026-10-15T23:28:37.500Z",
+    "ageDays": 54.52383566840278
+  },
+  "argparse": {
+    "version": "3.0.4",
+    "published": "2026-10-24T07:16:22.794Z",
+    "ageDays": 46.19900639253472
+  },
+  "oxlint": {
+    "version": "1.95.0",
+    "published": "2026-11-23T16:09:10.069Z",
+    "ageDays": 15.829015650636574
+  },
+  "oxfmt": {
+    "version": "0.80.0",
+    "published": "2026-11-23T16:11:37.016Z",
+    "ageDays": 15.827315629108796
+  }
+}
