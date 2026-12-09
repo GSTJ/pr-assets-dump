@@ -1,0 +1,44 @@
+[
+  {
+    "command": "pnpm build",
+    "code": 0,
+    "seconds": 11.1,
+    "log": "/tmp/gstj-oss-20261209/modal611-build.log"
+  },
+  {
+    "command": "pnpm test",
+    "code": 0,
+    "seconds": 12.2,
+    "log": "/tmp/gstj-oss-20261209/modal611-test.log"
+  },
+  {
+    "command": "pnpm lint",
+    "code": 0,
+    "seconds": 0.7,
+    "log": "/tmp/gstj-oss-20261209/modal611-lint.log"
+  },
+  {
+    "command": "pnpm format",
+    "code": 0,
+    "seconds": 0.6,
+    "log": "/tmp/gstj-oss-20261209/modal611-format.log"
+  },
+  {
+    "command": "pnpm typecheck",
+    "code": 0,
+    "seconds": 3.1,
+    "log": "/tmp/gstj-oss-20261209/modal611-typecheck.log"
+  },
+  {
+    "command": "pnpm changelog:check",
+    "code": 0,
+    "seconds": 11.7,
+    "log": "/tmp/gstj-oss-20261209/modal611-changelog-check.log"
+  },
+  {
+    "command": "pnpm release:check",
+    "code": 0,
+    "seconds": 4.3,
+    "log": "/tmp/gstj-oss-20261209/modal611-release-check.log"
+  }
+]
