@@ -1,0 +1,27 @@
+[
+  {
+    "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "expected": 0,
+    "actual": 0
+  },
+  {
+    "input": "xyz",
+    "expected": 1,
+    "actual": 1
+  },
+  {
+    "input": "",
+    "expected": 1,
+    "actual": 1
+  },
+  {
+    "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "expected": 1,
+    "actual": 1
+  },
+  {
+    "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "expected": 1,
+    "actual": 1
+  }
+]
