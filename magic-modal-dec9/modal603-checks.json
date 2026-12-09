@@ -1,0 +1,56 @@
+[
+  {
+    "command": "pnpm build",
+    "code": 0,
+    "seconds": 6.5,
+    "log": "/tmp/gstj-oss-20261209/modal603-build.log"
+  },
+  {
+    "command": "pnpm test",
+    "code": 0,
+    "seconds": 3.8,
+    "log": "/tmp/gstj-oss-20261209/modal603-test.log"
+  },
+  {
+    "command": "pnpm lint",
+    "code": 0,
+    "seconds": 0.5,
+    "log": "/tmp/gstj-oss-20261209/modal603-lint.log"
+  },
+  {
+    "command": "pnpm format",
+    "code": 0,
+    "seconds": 0.4,
+    "log": "/tmp/gstj-oss-20261209/modal603-format.log"
+  },
+  {
+    "command": "pnpm typecheck",
+    "code": 0,
+    "seconds": 2.1,
+    "log": "/tmp/gstj-oss-20261209/modal603-typecheck.log"
+  },
+  {
+    "command": "pnpm changelog:check",
+    "code": 0,
+    "seconds": 10.8,
+    "log": "/tmp/gstj-oss-20261209/modal603-changelog-check.log"
+  },
+  {
+    "command": "pnpm release:check",
+    "code": 0,
+    "seconds": 4.0,
+    "log": "/tmp/gstj-oss-20261209/modal603-release-check.log"
+  },
+  {
+    "command": "node packages/modal/tools/release-integrity.mjs classify",
+    "code": 0,
+    "seconds": 1.8,
+    "log": "/tmp/gstj-oss-20261209/modal603-classify.log"
+  },
+  {
+    "command": "node /tmp/gstj-oss-20261209/modal-capture.mjs modal603 /tmp/gstj-modal-20261209/apps/docs/out",
+    "code": 0,
+    "seconds": 2.0,
+    "log": "/tmp/gstj-oss-20261209/modal603-_tmp_gstj-modal-20261209_apps_docs_out.log"
+  }
+]
