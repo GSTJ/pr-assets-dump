@@ -1,0 +1,140 @@
+Local cold CLI run, PostHog fixture responses, no installed dependencies
+<!-- pegada-events-audit -->
+## Events audit
+
+Seven days, 2026-12-02 12:05 UTC to 2026-12-09 12:05 UTC. Catalogue: 69 events. Generated 2026-12-09 12:05 UTC.
+
+### Findings
+
+- 69 catalogue events have no volume: `Advertisement`, `AI Story Landing CTA Clicked`, `AI Story Landing Viewed`, `AI Story Lead Captured`, `App Review`, `App Review Request`, `App Review Skipped`, `Chat Opened`, `Complete Dog Profile`, `Create Dog Profile`, `Deck Served`, `Deep Link Opened` and 57 more.
+
+### 1. Every event seen
+
+People are counted per event, so the library columns, which are event counts, do not add up to them.
+
+No events at all in the window.
+
+Client events by app version. `unknown` is a browser or a build that predates the property.
+
+No client events in the window.
+
+### 2. Catalogue coverage
+
+**Catalogue events with zero volume: 69**
+
+- `Advertisement`
+- `AI Story Landing CTA Clicked`
+- `AI Story Landing Viewed`
+- `AI Story Lead Captured`
+- `App Review`
+- `App Review Request`
+- `App Review Skipped`
+- `Chat Opened`
+- `Complete Dog Profile`
+- `Create Dog Profile`
+- `Deck Served`
+- `Deep Link Opened`
+- `Delete Account Canceled`
+- `Delete Account Confirmed`
+- `Delete Account Pressed`
+- `Dog Link Opened`
+- `Dog Link Profile Opened`
+- `Dog Link Sign In Banner Shown`
+- `Empty Deck Action Tapped`
+- `Empty Deck Shown`
+- `Fake Door Notify Toggled`
+- `Fake Door Shown`
+- `Fake Door Tapped`
+- `Feedback`
+- `Image Moderation Result`
+- `Like Limit Reached`
+- `Location Permission`
+- `Logout Canceled`
+- `Logout Confirmed`
+- `Logout Pressed`
+- `Manual Feedback`
+- `Match Created`
+- `Message Sent`
+- `New Match`
+- `Open Privacy Policy`
+- `Open Terms Of Use`
+- `OTP Requested`
+- `OTP Verified`
+- `Paywall Viewed`
+- `Profile Photo Added`
+- `Push Notification Opened`
+- `Push Permission`
+- `Push Receipt Result`
+- `Push Ticket Result`
+- `Reengagement Cron Ran`
+- `Reengagement Push Sent`
+- `Reengagement Push Suppressed`
+- `Referral Captured`
+- `Report Submitted`
+- `Restore Purchases Success`
+- `RestorePurchases`
+- `Save Preferences Pressed`
+- `Save Profile Pressed`
+- `Share Completed`
+- `Share Prompt Shown`
+- `Share Prompt Tapped`
+- `Share Tapped`
+- `Sign In Email Submitted`
+- `Signup Attributed`
+- `Skip Complete Dog Profile`
+- `Store Redirect`
+- `Subscription Event`
+- `Subscription Webhook Rejected`
+- `Swipe`
+- `Swipe Back`
+- `Update Required Shown`
+- `Update Required Store Tapped`
+- `Upgrade`
+- `User Typed Invalid OTP code`
+
+**Seen but not in the catalogue: 0**
+
+Nothing arrived under a name the catalogue does not have.
+
+**PostHog's own events: 0**
+
+Autocapture and session events, listed apart because no code in this repo sends them.
+
+No autocapture events in the window.
+
+### 3. Property sanity on the funnel events
+
+A key counts as present when it is in the payload, even when its value is null.
+
+#### `Paywall Viewed`
+
+No events in the window.
+
+#### `Swipe`
+
+No events in the window.
+
+#### `New Match`
+
+No events in the window.
+
+#### `Create Dog Profile`
+
+No events in the window.
+
+#### `Empty Deck Shown`
+
+No events in the window.
+
+#### `Reengagement Push Sent`
+
+No events in the window.
+
+
+### 5. Exceptions
+
+The 15 busiest `$exception` groups in the window, by exception type and message. Messages are cut at 120 characters, and the grouping is on the cut value, so two failures that differ only in a trailing id count as one. Frame is the line that threw, on one of the events in the group, and `n/a` when the exception arrived without a stack. App version is the build the phone was running, and `n/a` on anything the server threw.
+
+First seen and last seen are the ends of the group inside the window, to the minute in UTC. They are how a fix reads: a total covering seven days looks the same whether the fault is still throwing or stopped on Monday, and a last seen several days old is one that stopped. A group first seen in the last 24 hours is marked (new).
+
+No exceptions in the window.
