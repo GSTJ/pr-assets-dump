@@ -1,0 +1,42 @@
+[
+  {
+    "check": "build",
+    "exit": 0
+  },
+  {
+    "check": "modal-tests",
+    "exit": 0
+  },
+  {
+    "check": "docs-tests",
+    "exit": 0
+  },
+  {
+    "check": "shim-tests",
+    "exit": 0
+  },
+  {
+    "check": "security",
+    "exit": 0
+  },
+  {
+    "check": "lint",
+    "exit": 0
+  },
+  {
+    "check": "format",
+    "exit": 0
+  },
+  {
+    "check": "typecheck",
+    "exit": 0
+  },
+  {
+    "check": "changelog",
+    "exit": 0
+  },
+  {
+    "check": "release",
+    "exit": 0
+  }
+]
