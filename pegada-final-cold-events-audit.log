@@ -1,0 +1,167 @@
+Head e42eba071720c07e401bc1cb41d4bbc9174c335c
+$ node --import ./fixture.mjs scripts/metrics/events-audit.mjs --dry-run
+Local PostHog fixture responses, no installed dependencies
+<!-- pegada-events-audit -->
+## Events audit
+
+Seven days, 2026-12-02 12:16 UTC to 2026-12-09 12:16 UTC. Catalogue: 69 events. Generated 2026-12-09 12:16 UTC.
+
+### Findings
+
+- 67 catalogue events have no volume: `Advertisement`, `AI Story Landing CTA Clicked`, `AI Story Landing Viewed`, `AI Story Lead Captured`, `App Review`, `App Review Request`, `App Review Skipped`, `Chat Opened`, `Complete Dog Profile`, `Create Dog Profile`, `Deck Served`, `Deep Link Opened` and 55 more.
+- `Swipe` is missing required properties: `source` on 33.3%.
+
+### 1. Every event seen
+
+People are counted per event, so the library columns, which are event counts, do not add up to them.
+
+| Event | Catalogue | Events | People | posthog-react-native | web | posthog-node | other |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `Swipe` | mobile | 3 | 2 | 3 | 0 | 0 | 0 |
+| `Paywall Viewed` | mobile | 1 | 1 | 1 | 0 | 0 | 0 |
+
+Client events by app version. `unknown` is a browser or a build that predates the property.
+
+| Event | App version | Events |
+| --- | --- | --- |
+| `Swipe` | `1.7.3` | 3 |
+| `Paywall Viewed` | `1.7.3` | 1 |
+
+### 2. Catalogue coverage
+
+**Catalogue events with zero volume: 67**
+
+- `Advertisement`
+- `AI Story Landing CTA Clicked`
+- `AI Story Landing Viewed`
+- `AI Story Lead Captured`
+- `App Review`
+- `App Review Request`
+- `App Review Skipped`
+- `Chat Opened`
+- `Complete Dog Profile`
+- `Create Dog Profile`
+- `Deck Served`
+- `Deep Link Opened`
+- `Delete Account Canceled`
+- `Delete Account Confirmed`
+- `Delete Account Pressed`
+- `Dog Link Opened`
+- `Dog Link Profile Opened`
+- `Dog Link Sign In Banner Shown`
+- `Empty Deck Action Tapped`
+- `Empty Deck Shown`
+- `Fake Door Notify Toggled`
+- `Fake Door Shown`
+- `Fake Door Tapped`
+- `Feedback`
+- `Image Moderation Result`
+- `Like Limit Reached`
+- `Location Permission`
+- `Logout Canceled`
+- `Logout Confirmed`
+- `Logout Pressed`
+- `Manual Feedback`
+- `Match Created`
+- `Message Sent`
+- `New Match`
+- `Open Privacy Policy`
+- `Open Terms Of Use`
+- `OTP Requested`
+- `OTP Verified`
+- `Profile Photo Added`
+- `Push Notification Opened`
+- `Push Permission`
+- `Push Receipt Result`
+- `Push Ticket Result`
+- `Reengagement Cron Ran`
+- `Reengagement Push Sent`
+- `Reengagement Push Suppressed`
+- `Referral Captured`
+- `Report Submitted`
+- `Restore Purchases Success`
+- `RestorePurchases`
+- `Save Preferences Pressed`
+- `Save Profile Pressed`
+- `Share Completed`
+- `Share Prompt Shown`
+- `Share Prompt Tapped`
+- `Share Tapped`
+- `Sign In Email Submitted`
+- `Signup Attributed`
+- `Skip Complete Dog Profile`
+- `Store Redirect`
+- `Subscription Event`
+- `Subscription Webhook Rejected`
+- `Swipe Back`
+- `Update Required Shown`
+- `Update Required Store Tapped`
+- `Upgrade`
+- `User Typed Invalid OTP code`
+
+**Seen but not in the catalogue: 0**
+
+Nothing arrived under a name the catalogue does not have.
+
+**PostHog's own events: 0**
+
+Autocapture and session events, listed apart because no code in this repo sends them.
+
+No autocapture events in the window.
+
+### 3. Property sanity on the funnel events
+
+A key counts as present when it is in the payload, even when its value is null.
+
+#### `Paywall Viewed`
+
+1 events, 1 people.
+
+Keys seen: `trigger`.
+
+| Required key | Share of events missing it |
+| --- | --- |
+| `trigger` | 0.0% |
+
+0.0% of events came from an anonymous distinct id, across 1 ids.
+
+#### `Swipe`
+
+3 events, 2 people.
+
+Keys seen: `__proto__`, `dog_id`, `source`, `swipe_type`.
+
+| Required key | Share of events missing it |
+| --- | --- |
+| `dog_id` | 0.0% |
+| `source` | 33.3% |
+| `swipe_type` | 0.0% |
+
+0.0% of events came from an anonymous distinct id, across 2 ids.
+
+#### `New Match`
+
+No events in the window.
+
+#### `Create Dog Profile`
+
+No events in the window.
+
+#### `Empty Deck Shown`
+
+No events in the window.
+
+#### `Reengagement Push Sent`
+
+No events in the window.
+
+
+### 5. Exceptions
+
+The 15 busiest `$exception` groups in the window, by exception type and message. Messages are cut at 120 characters, and the grouping is on the cut value, so two failures that differ only in a trailing id count as one. Frame is the line that threw, on one of the events in the group, and `n/a` when the exception arrived without a stack. App version is the build the phone was running, and `n/a` on anything the server threw.
+
+First seen and last seen are the ends of the group inside the window, to the minute in UTC. They are how a fix reads: a total covering seven days looks the same whether the fault is still throwing or stopped on Monday, and a last seen several days old is one that stopped. A group first seen in the last 24 hours is marked (new).
+
+No exceptions in the window.
+
+Exit 0; node_modules absent

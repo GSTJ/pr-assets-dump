@@ -1,0 +1,167 @@
+Head e42eba071720c07e401bc1cb41d4bbc9174c335c
+$ node --import ./fixture.mjs scripts/metrics/daily.mjs --dry-run
+Local PostHog fixture responses, no installed dependencies
+<!-- pegada-daily-metrics -->
+## Daily metrics
+
+Last 7 days: 2026-12-02 12:16 UTC to 2026-12-09 12:16 UTC.
+Previous 7 days: 2026-11-25 12:16 UTC to 2026-12-02 12:16 UTC.
+Updated 2026-12-09 12:16 UTC.
+
+### Core
+
+| Metric | Last 7 days | Previous 7 days | Delta |
+| --- | ---: | ---: | ---: |
+| Active users (app and site) | 0 | 0 | 0 |
+| New signups (Create Dog Profile) | 0 | 0 | 0 |
+| Swipes | 0 | 0 | 0 |
+| Swipers (distinct) | 0 | 0 | 0 |
+| Matches (New Match) | 0 | 0 | 0 |
+| Messages sent | 0 | 0 | 0 |
+| Paywall views | 0 | 0 | 0 |
+| Upgrades (type success) | 0 | 0 | 0 |
+
+### Sharing and deck
+
+| Metric | Last 7 days | Previous 7 days | Delta |
+| --- | ---: | ---: | ---: |
+| Share Tapped | 0 | 0 | 0 |
+| Share Completed | 0 | 0 | 0 |
+| Share Completed (option story) | 0 | 0 | 0 |
+| Empty Deck Shown | 0 | 0 | 0 |
+| Share Prompt Tapped | 0 | 0 | 0 |
+
+### Deck
+
+| Metric | Last 7 days | Previous 7 days | Delta |
+| --- | ---: | ---: | ---: |
+| Deck Served | 0 | 0 | 0 |
+| Swipers served a deck | 0 | 0 | 0 |
+| Cards served per page | n/a | n/a | n/a |
+| Cards from primary | 0 | 0 | 0 |
+| Cards from beyond_radius | 0 | 0 | 0 |
+| Cards from same_gender | 0 | 0 | 0 |
+| Cards from recycled_pass | 0 | 0 | 0 |
+| Short pages (served under requested) | n/a | n/a | n/a |
+
+### Push
+
+| Metric | Last 7 days | Previous 7 days | Delta |
+| --- | ---: | ---: | ---: |
+| Reengagement Push Sent | 0 | 0 | 0 |
+| Users reached by push | 0 | 0 | 0 |
+| Reengagement Push Suppressed | 0 | 0 | 0 |
+| Users held back from a push | 0 | 0 | 0 |
+| Push Ticket Result | 0 | 0 | 0 |
+| Push Ticket Result ok rate | n/a | n/a | n/a |
+| Push Notification Opened | 0 | 0 | 0 |
+| Push open rate | n/a | n/a | n/a |
+| Push attributed returns (60 min) | 0 | 0 | 0 |
+| Push attributed return rate | n/a | n/a | n/a |
+
+#### Reengagement cron
+
+No cron run reported in the last 7 days. The job sends one row an hour whatever it decides, so nothing here is the cron rather than a quiet week.
+
+The cron reports one row an hour. Users in weekly floor is how many people had already been notified inside the last week when it last ran, and they are never candidates, so a large floor next to zero sends is the cadence holding people rather than a broken job. A last run several hours old is the job.
+
+#### Reengagement cron, last 24 runs
+
+No cron run reported in the last 7 days. The job sends one row an hour whatever it decides, so nothing here is the cron rather than a quiet week.
+
+Coverage note: the store build 1.6.2 cannot emit Fake Door Tapped, Push Notification Opened, Share Completed, Share Prompt Tapped, Share Tapped, so those rows read zero for anyone still on it. They measure reach, not the product. Push Notification Opened is the exception: the over the air update of 2026-09-04 carries it to the 1.6.2 runtime, so that row fills from every phone that has taken the update and the gap is only the devices that have not.
+
+### Active users by app version
+
+No events in either window.
+
+### OTA updates in use
+
+No app events in the last 7 days.
+
+Update is the first 8 characters of the update id the device launched. Unknown rows are devices on a build published before the app started reporting this.
+
+### Active users by city
+
+No events in either window.
+
+No city: 0 of 0 (n/a) in the last 7 days, 0 of 0 (n/a) in the previous 7 days.
+
+City is the one the app reverse geocoded after the person allowed location, falling back to the PostHog IP lookup and then to unknown.
+
+### Upgrade by type
+
+No events in either window.
+
+### Upgrade by package
+
+No events in either window.
+
+### Upgrade by source
+
+No events in either window.
+
+### Upgrade by sandbox
+
+No events in either window.
+
+### Upgrade by app version
+
+No events in either window.
+
+### Share Completed by option
+
+No events in either window.
+
+### Push Ticket Result by status
+
+No events in either window.
+
+### Fake Door Tapped by feature
+
+No events in either window.
+
+### Reengagement Push Suppressed by reason
+
+No events in either window.
+
+### Signup Attributed by ref
+
+No events in either window.
+
+### Image Moderation Result by verdict
+
+No events in either window.
+
+### Image Moderation Result by reason
+
+No events in either window.
+
+### Subscription Event by type
+
+No events in either window.
+
+### Paywall Viewed by trigger
+
+No events in either window.
+
+### Subscription Event by period type
+
+No events in either window.
+
+### Subscription Event by cancel reason
+
+No events in either window.
+
+### Subscription Event by product
+
+No events in either window.
+
+### Subscription Webhook Rejected by reason
+
+No events in either window.
+
+This comment is rewritten in place by the daily metrics workflow.
+
+
+Exit 0; node_modules absent
