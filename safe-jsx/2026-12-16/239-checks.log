@@ -1,0 +1,41 @@
+$ pnpm run lint
+$ oxlint --report-unused-disable-directives
+$ pnpm run format
+$ oxfmt --check .
+Checking formatting...
+
+All matched files use the correct format.
+Finished in 19ms on 32 files using 18 threads.
+$ pnpm run typecheck
+$ tsc --noEmit
+$ pnpm run test -- --runInBand
+$ jest --coverage && node tools/release-check.mjs && node tools/security-check.mjs -- --runInBand
+dyld[41175]: Symbol not found: __ZN5folly13setThreadNameENS_5RangeIPKcEE
+  Referenced from: <0BA21576-CABE-3303-A4DF-5DD1AD96AAA2> /opt/homebrew/Cellar/watchman/2026.10.26.00/bin/watchman
+  Expected in:     <C7070825-33F9-3334-8CA9-E7B967A6071C> /opt/homebrew/Cellar/folly/2026.12.14.00/lib/libfolly.0.58.0-dev.dylib
+
+Watchman:  watchman --no-pretty get-sockname returned with exit code=null, signal=SIGABRT, stderr= dyld[41175]: Symbol not found: __ZN5folly13setThreadNameENS_5RangeIPKcEE
+  Referenced from: <0BA21576-CABE-3303-A4DF-5DD1AD96AAA2> /opt/homebrew/Cellar/watchman/2026.10.26.00/bin/watchman
+  Expected in:     <C7070825-33F9-3334-8CA9-E7B967A6071C> /opt/homebrew/Cellar/folly/2026.12.14.00/lib/libfolly.0.58.0-dev.dylib
+
+ok - missing changelog dependency never reaches npx
+ok - same-version releases cannot make npm force a tag
+ok - release tags are annotated and idempotent
+ok - an unpublished release tag can follow its squash commit
+ok - a published release tag is immutable
+ok - an unexpected local annotation is preserved
+ok - publish accepts the matching annotated tag on main
+ok - publish rejects a tag that does not match package.json
+ok - publish rejects a tag moved after the release event
+ok - publish rejects release notes that drift from the changelog
+ok - publish rejects a lightweight release tag
+ok - publish rejects a release tag outside main
+ok - publish accepts a main checkout past the release tag
+release tooling check passed (13 controls)
+security regressions passed: deepmerge CJS/UMD, patch coverage, minimatch amplification, glob cancellation and compatibility
+$ pnpm run build
+$ rimraf lib && tsc -p tsconfig.build.json
+$ pnpm run audit
+$ node tools/security-audit.mjs
+security regressions passed: deepmerge CJS/UMD, patch coverage, minimatch amplification, glob cancellation and compatibility
+audit passed: 0 locally patched advisory reports
