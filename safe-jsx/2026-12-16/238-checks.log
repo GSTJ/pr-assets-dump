@@ -1,3 +1,16 @@
+$ pnpm install --frozen-lockfile --ignore-scripts
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 4, reused 4, downloaded 0, added 4, done
+Packages: +4 -22 (100% reused)
+++++----------------------
+
+devDependencies:
+↑ oxlint 1.95.0 → 1.96.0
+
+✓ Lockfile passes supply-chain policies
+· Lockfile is up to date, resolution step is skipped
+
+Done in 592ms using pnpm v12.26.0
 $ pnpm run lint
 $ oxlint --report-unused-disable-directives
 $ pnpm run format
@@ -5,16 +18,16 @@ $ oxfmt --check .
 Checking formatting...
 
 All matched files use the correct format.
-Finished in 21ms on 32 files using 18 threads.
+Finished in 27ms on 32 files using 18 threads.
 $ pnpm run typecheck
 $ tsc --noEmit
 $ pnpm run test -- --runInBand
 $ jest --coverage && node tools/release-check.mjs && node tools/security-check.mjs -- --runInBand
-dyld[41150]: Symbol not found: __ZN5folly13setThreadNameENS_5RangeIPKcEE
+dyld[73121]: Symbol not found: __ZN5folly13setThreadNameENS_5RangeIPKcEE
   Referenced from: <0BA21576-CABE-3303-A4DF-5DD1AD96AAA2> /opt/homebrew/Cellar/watchman/2026.10.26.00/bin/watchman
   Expected in:     <C7070825-33F9-3334-8CA9-E7B967A6071C> /opt/homebrew/Cellar/folly/2026.12.14.00/lib/libfolly.0.58.0-dev.dylib
 
-Watchman:  watchman --no-pretty get-sockname returned with exit code=null, signal=SIGABRT, stderr= dyld[41150]: Symbol not found: __ZN5folly13setThreadNameENS_5RangeIPKcEE
+Watchman:  watchman --no-pretty get-sockname returned with exit code=null, signal=SIGABRT, stderr= dyld[73121]: Symbol not found: __ZN5folly13setThreadNameENS_5RangeIPKcEE
   Referenced from: <0BA21576-CABE-3303-A4DF-5DD1AD96AAA2> /opt/homebrew/Cellar/watchman/2026.10.26.00/bin/watchman
   Expected in:     <C7070825-33F9-3334-8CA9-E7B967A6071C> /opt/homebrew/Cellar/folly/2026.12.14.00/lib/libfolly.0.58.0-dev.dylib
 
@@ -39,3 +52,12 @@ $ pnpm run audit
 $ node tools/security-audit.mjs
 security regressions passed: deepmerge CJS/UMD, patch coverage, minimatch amplification, glob cancellation and compatibility
 audit passed: 0 locally patched advisory reports
+
+The default Jest invocation returned without a summary after a local Watchman loader failure. Direct rerun below disables Watchman.
+$ pnpm exec jest --coverage --watchman=false --runInBand
+
+Test Suites: 2 passed, 2 total
+Tests:       71 passed, 71 total
+Snapshots:   0 total
+Time:        1.204 s
+Ran all test suites.
